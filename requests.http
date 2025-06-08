@@ -1,0 +1,11 @@
+###
+
+# Example return html page with <meta name="go-import" where link to github in content
+GET http://go.uber.org/zap
+
+###
+
+# curl --location 'google.golang.org/genproto/googleapis/rpc?go-get=1%20'
+GET google.golang.org/genproto/googleapis/rpc?go-get=1
+
+###

@@ -1,0 +1,19 @@
+###
+
+# Get go.mod file from github without tag from "main" branch
+GET https://raw.githubusercontent.com/google/wire/refs/heads/main/go.mod
+
+###
+
+# Get go.mod file from github by tag
+GET https://raw.githubusercontent.com/google/wire/refs/tags/v0.3.0/go.mod
+
+###
+
+# Get list of tags in json
+GET https://api.github.com/repos/google/wire/tags
+
+###
+
+# Repository info
+GET https://api.github.com/repos/google/wire

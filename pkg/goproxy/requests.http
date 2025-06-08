@@ -1,0 +1,24 @@
+###
+
+# Returns a list of known versions of the given module in plain text, one per line
+GET https://proxy.golang.org/go.uber.org/zap/@v/list
+
+###
+
+# Returns the go.mod file for a specific version of a module
+GET https://proxy.golang.org/go.uber.org/zap/@v/v1.27.0.mod
+
+###
+
+# Returns JSON-formatted metadata for a specific version of a module
+GET https://proxy.golang.org/go.uber.org/zap/@v/v1.27.0.info
+
+###
+
+# Returns JSON-formatted metadata about the latest known version of a module
+GET https://proxy.golang.org/go.uber.org/zap/@latest
+
+###
+
+# Returns a zip file containing the contents of a specific version of a module.
+GET https://proxy.golang.org/go.uber.org/zap/@v/v1.27.0.zip
